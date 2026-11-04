@@ -1,0 +1,17 @@
+# Python / Virtual Environments
+venv/
+__pycache__/
+*.pyc
+
+# Dataset and Outputs (Keep these local only)
+data/
+outputs/
+submissions/
+*.csv
+*.pth
+*.ckpt
+
+# IDE / Mac metadata
+.DS_Store
+.vscode/
+.idea/
