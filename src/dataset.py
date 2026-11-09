@@ -17,11 +17,17 @@ class GenAIAgeDataset(Dataset):
         return len(self.df)
 
     def __getitem__(self, idx):
-        # get image filename
         img_name = self.df.iloc[idx]['Image']
-        img_path = os.path.join(self.img_dir, img_name)
         
-        # load image and convert
+        # test mode
+        if self.is_test:
+            img_path = os.path.join(self.img_dir, 'validation', img_name)
+        else:
+            # training mode
+            img_path = os.path.join(self.img_dir, 'training', img_name)
+            if not os.path.exists(img_path):
+                img_path = os.path.join(self.img_dir, 'validation', img_name)
+
         image = Image.open(img_path).convert('RGB')
         
         if self.transform:
@@ -30,7 +36,6 @@ class GenAIAgeDataset(Dataset):
         if self.is_test:
             return image, img_name
         else:
-            # target variable
             age = float(self.df.iloc[idx]['Age'])
             return image, torch.tensor(age, dtype=torch.float32)
 

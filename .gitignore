@@ -1,9 +1,9 @@
-# Python / Virtual Environments
+# virtual env.
 venv/
 __pycache__/
 *.pyc
 
-# Dataset and Outputs (Keep these local only)
+# dataset and outputs
 data/
 outputs/
 submissions/
@@ -11,7 +11,7 @@ submissions/
 *.pth
 *.ckpt
 
-# IDE / Mac metadata
+# metadata
 .DS_Store
 .vscode/
 .idea/
