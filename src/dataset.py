@@ -30,7 +30,7 @@ class GenAIAgeDataset(Dataset):
         if img_path is None or not os.path.exists(img_path):
             if self.is_test:
                 # Generate a blank placeholder image so inference doesn't crash on missing files
-                image = Image.new('RGB', (224, 224), color=0)
+                image = Image.new('RGB', (224, 224), color=128)
             else:
                 raise FileNotFoundError(f"Could not find training image {img_name} inside {self.img_dir}")
         else:
