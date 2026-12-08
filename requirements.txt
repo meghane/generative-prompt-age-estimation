@@ -1,0 +1,14 @@
+numpy
+pandas
+Pillow
+torch
+torchvision
+timm
+transformers
+huggingface-hub
+safetensors
+scikit-learn
+scipy
+lightgbm
+tqdm
+threadpoolctl
