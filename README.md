@@ -212,6 +212,25 @@ generative prompt.
 Ensemble weights are optimized using out-of-fold predictions,
 so the resulting validation score may be optimistic.
 
+
+## Use of AI
+
+ChatGPT was used throughout this project to assist with
+code development, debugging, and troubleshooting. I
+encountered numerous roadblocks during implementation,
+particularly with model integration, feature extraction,
+and improving prediction accuracy.
+
+AI assistance helped me explore alternative approaches,
+resolve technical issues, and refine the implementation.
+I tested the suggested approaches, evaluated their
+performance, and made adjustments based on the validation
+results and Kaggle leaderboard scores.
+
+The final solution was developed through an iterative
+process of experimentation, troubleshooting, and evaluation.
+
+
 ## References
 
 - [DINOv2](https://github.com/facebookresearch/dinov2)
